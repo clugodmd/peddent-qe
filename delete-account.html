@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Delete Account — PedsDentQE</title>
+<link rel="stylesheet" href="/ios-page.css">
+</head>
+<body>
+<header><a href="/" aria-label="Back to the app">‹ Back</a><h1>Delete Account</h1></header>
+<main>
+<div class="card warn">
+<p><strong>This permanently deletes your PedsDentQE account.</strong></p>
+<p>Your sign-in, study progress, statistics and session history are removed and cannot be recovered.</p>
+</div>
+<p class="muted">Confirm it is you by entering the email and password for the account you want to delete.</p>
+<form id="f" autocomplete="off">
+<label for="email">Email</label>
+<input id="email" type="email" inputmode="email" autocapitalize="none" autocorrect="off" required>
+<label for="pw">Password</label>
+<input id="pw" type="password" required>
+<label for="confirm">Type DELETE to confirm</label>
+<input id="confirm" type="text" autocapitalize="characters" autocorrect="off" required>
+<button id="go" type="submit" disabled>Delete my account</button>
+<div id="msg" role="status" aria-live="polite"></div>
+</form>
+<p class="muted">Trouble? Email <a href="mailto:support@pedsdentqe.com">support@pedsdentqe.com</a> and we will delete it for you. <a href="/privacy.html">Privacy Policy</a></p>
+</main>
+<script src="/delete-account.js"></script>
+</body>
+</html>
