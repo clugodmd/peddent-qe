@@ -1,6 +1,6 @@
 {
-  "name": "PedBoards QE",
-  "short_name": "PedBoards QE",
+  "name": "PedsDentQE",
+  "short_name": "PedsDentQE",
   "description": "Pediatric Dental Board Exam Preparation - Study smarter, pass stronger",
   "start_url": "/",
   "scope": "/",
