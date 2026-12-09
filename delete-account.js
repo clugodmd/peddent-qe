@@ -5,7 +5,7 @@
   var PROJECT = 'peddent-qe';
   var AUTH = 'https://identitytoolkit.googleapis.com/v1/accounts:';
   var DOCS = 'https://firestore.googleapis.com/v1/projects/' + PROJECT + '/databases/(default)/documents/';
-  var SUBCOLLECTIONS = ['progress', 'stats', 'sessions', 'tutorUsage', 'verification', 'emailSchedule'];
+  var SUBCOLLECTIONS = ['progress', 'stats', 'sessions', 'tutorUsage', 'verification', 'emailSchedule', 'meta'];
 
   var $ = function (id) { return document.getElementById(id); };
   var form = $('f'), go = $('go'), msg = $('msg');

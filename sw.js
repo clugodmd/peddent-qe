@@ -2,8 +2,8 @@
 // Strategy: Network-first for HTML/JS/CSS (always fresh), cache-first for images/fonts
 // Auto-updates silently: when a new version is detected, reload all open tabs automatically.
 
-const CACHE_VERSION = 'peddent-qe-v7';
-const STATIC_ASSETS = ['/manifest.json', '/favicon.svg', '/apple-touch-icon.png'];
+const CACHE_VERSION = 'peddent-qe-v8';
+const STATIC_ASSETS = ['/manifest.json', '/favicon.png', '/apple-touch-icon.png'];
 
 // ── Install: pre-cache static assets only ─────────────────────────────────
 self.addEventListener('install', (event) => {
