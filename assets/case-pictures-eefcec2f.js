@@ -58,7 +58,11 @@
     ["A 1-month-old has a firm mandibular incisor present since bi", 'rigafede'],
     ["A 2-year-old fell 30 minutes ago. The parent brings the toot", 'avulsion_primary'],
     ["A 3-year-old lost this mandibular primary incisor without tr", 'hpp'],
-    ["A patient has amber, translucent teeth with rapid wear, and ", 'di']
+    ["A patient has amber, translucent teeth with rapid wear, and ", 'di'],
+    // New wording, 12/31/2026.
+    ["A compound odontoma was removed, but the permanent central incisor is still impacted", 'odontoma'],
+    ["An 8-year-old had an intruded permanent incisor with an open apex", 'intrusion'],
+    ["Which inheritance pattern does Gardner syndrome follow", 'gardner']
   ];
 
   function figure(key) {
