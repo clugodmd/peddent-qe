@@ -84,8 +84,8 @@
     if (el.getAttribute('data-kind') !== kind) {
       el.setAttribute('data-kind', kind);
       el.innerHTML = kind === 'verify'
-        ? '<div class="g-card"><h1>Confirm your UT email</h1>' +
-          '<p>Free access is for UT residents and faculty. We sent a link to</p><p class="g-mail"></p>' +
+        ? '<div class="g-card"><h1>Confirm your email</h1>' +
+          '<p>Your free access starts when you confirm your email address. We sent a link to</p><p class="g-mail"></p>' +
           '<p>Open that email, tap the link, then come back here. Check the junk folder if you do not see it.</p>' +
           '<button type="button" class="g-main" data-act="check">I tapped the link</button>' +
           '<button type="button" data-act="resend">Send the email again</button>' +
